@@ -1,0 +1,6 @@
+{
+  "name": "GSEB Books & Solutions",
+  "description": "Gujarat GSEB Board books, solutions, notes, videos and previous years papers",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
